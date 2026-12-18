@@ -26,8 +26,8 @@ const App: React.FC = () => {
                 <Hero />
                 <Stats />
                 <About />
-                <Projects />
                 <Experience />
+                <Projects />
                 <SkillsChart />
               </main>
               <Contact />

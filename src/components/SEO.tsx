@@ -19,8 +19,8 @@ const SEO: React.FC = () => {
     email: CONTACT_INFO.email,
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Ithaca',
-      addressRegion: 'NY',
+      addressLocality: 'Shanghai',
+      addressCountry: 'CN',
     },
     alumniOf: [
       {
@@ -33,13 +33,13 @@ const SEO: React.FC = () => {
       },
     ],
     knowsAbout: [
+      'AI Product Management',
+      'Conversational AI',
+      'LLM Evaluation',
+      'A/B Testing',
       'Data Analytics',
-      'Business Intelligence',
-      'Financial Modeling',
       'Python',
       'SQL',
-      'System Engineering',
-      'Market Research',
     ],
     url: 'https://taojin-portfolio.com',
     sameAs: [`https://${CONTACT_INFO.linkedin}`, `https://${CONTACT_INFO.github}`],

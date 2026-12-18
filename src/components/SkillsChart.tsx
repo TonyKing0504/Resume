@@ -28,53 +28,27 @@ const SkillsChart: React.FC = () => {
             {/* Core competencies */}
             <div>
               <h3 className="eyebrow mb-8">{t.skills.coreCompetencies}</h3>
-              <div className="space-y-6">
-                {t.skills.skillList.map((skill) => {
-                  const pct = Math.round((skill.A / skill.fullMark) * 100);
-                  return (
-                    <div key={skill.subject}>
-                      <div className="flex justify-between items-baseline mb-2">
-                        <span className="text-[15px] text-ink">{skill.subject}</span>
-                        <span className="font-mono text-[12px] text-ink-tertiary">{pct}%</span>
-                      </div>
-                      <div
-                        className="h-1.5 w-full rounded-full bg-surface-2 overflow-hidden"
-                        role="progressbar"
-                        aria-valuenow={pct}
-                        aria-valuemin={0}
-                        aria-valuemax={100}
-                        aria-label={skill.subject}
-                      >
-                        <div
-                          className="h-full rounded-full bg-accent transition-[width] duration-700 ease-expo"
-                          style={{ width: inView ? `${pct}%` : '0%' }}
-                        />
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
+              <dl className="space-y-6">
+                {t.skills.skillList.map((skill) => (
+                  <div key={skill.subject}>
+                    <dt className="text-[15px] text-ink">{skill.subject}</dt>
+                    <dd className="mt-1.5 text-[13.5px] leading-relaxed text-ink-secondary">{skill.description}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
 
             {/* Tool stack + languages */}
             <div>
               <h3 className="eyebrow mb-8">{t.skills.toolStack}</h3>
-              <div className="space-y-6">
+              <dl className="space-y-6">
                 {t.skills.toolStackList.map((tool) => (
-                  <div key={tool.label}>
-                    <div className="flex justify-between items-baseline mb-2 gap-4">
-                      <span className="text-[15px] text-ink">{tool.label}</span>
-                      <span className="font-mono text-[12px] text-accent text-right">{tool.stack}</span>
-                    </div>
-                    <div className="h-1.5 w-full rounded-full bg-surface-2 overflow-hidden">
-                      <div
-                        className="h-full rounded-full bg-accent transition-[width] duration-700 ease-expo"
-                        style={{ width: inView ? `${tool.value}%` : '0%' }}
-                      />
-                    </div>
+                  <div key={tool.label} className="flex justify-between items-baseline gap-4">
+                    <dt className="text-[15px] text-ink">{tool.label}</dt>
+                    <dd className="font-mono text-[12px] text-accent text-right">{tool.stack}</dd>
                   </div>
                 ))}
-              </div>
+              </dl>
 
               <div className="mt-10 pt-8 border-t border-hairline">
                 <h4 className="eyebrow mb-4">{t.skills.languages}</h4>

@@ -35,8 +35,8 @@ const Navigation: React.FC = () => {
 
   const navLinks = [
     { name: t.nav.about, id: 'about' },
-    { name: t.nav.projects, id: 'projects' },
     { name: t.nav.experience, id: 'experience' },
+    { name: t.nav.projects, id: 'projects' },
     { name: t.nav.skills, id: 'skills' },
   ];
 

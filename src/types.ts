@@ -20,6 +20,5 @@ export interface Job {
 
 export interface SkillMetric {
   subject: string;
-  A: number;
-  fullMark: number;
+  description: string;
 }
